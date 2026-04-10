@@ -1,0 +1,65 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.env
+.env.*
+
+# ============================================================
+# Dataset — large, downloaded separately
+# ============================================================
+pc/GC10-DET/
+pc/gc10_yolo/
+
+# ============================================================
+# Training outputs
+# ============================================================
+pc/runs/
+
+# ============================================================
+# Verification outputs
+# ============================================================
+pc/verify_outputs/
+
+# ============================================================
+# Model weight files — large binaries, not source
+# ============================================================
+*.pt
+!pc/yolo26n.pt
+*.onnx
+
+# ============================================================
+# Android — build outputs
+# ============================================================
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+
+# ============================================================
+# Android — local machine config (SDK path etc.)
+# ============================================================
+android/local.properties
+
+# ============================================================
+# Android — IDE files
+# ============================================================
+android/.idea/workspace.xml
+android/.idea/tasks.xml
+android/.idea/gradle.xml
+android/.idea/assetWizardSettings.xml
+android/.idea/deploymentTargetSelector.xml
+android/.idea/caches/
+*.iml
+
+# ============================================================
+# OS noise
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
